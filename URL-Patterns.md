@@ -11,5 +11,7 @@ The patterns within the main `location.path` are used for guiding calls into spe
 ## Hashes
 A value in the `location.hash` is used by browsers to jump to a specific element `id` or `name`, but may also be used in a limited way to preselect a subdocument of interest within an interface. Hashes should attempt to avoid collision with bookmark elements (the default behavior) and must not be used for services without interfaces.
 
+* **#{@ID}** loads an interface with the object matching the `@id` or `id` mentioned as the "focus" or "selected" item in the interface being loaded. Watching this hash is possible within a tool as well, if it is helpful for navigating within a complex object without reloading the page. This pattern also allows for a user to share an address that primes the workspace for the item of interest without an additional step.
+
 ## Query Strings
 The `location.search` or `URLParams()` in the portion of the address after the `?` is easy to use for simple key-value pairs and can be passed easily with `GET`s, hyperlinks, or uncomplicated `fetch()` requests.
