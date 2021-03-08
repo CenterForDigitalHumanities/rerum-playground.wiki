@@ -6,3 +6,4 @@ Things to put in this wiki...
 * [[Tools]] users may interact with in a list. Include links to external tools and viewers we will link out to as well as those we plan to clone for internal use.
 * [[Interfaces]] presented to the User for working with an Agent, importing or viewing Manifests, Canvases, images, etc. The Export or What Next? interfaces can also be cataloged here. An Interface does not have to be a standalone web page, but might be a module on a page in the final product.
 * [[Fixtures]] are the set of objects that can be loaded by default in tools or selected by a User.
+* [[Technologies]] encompass the borrowed libraries, the architecture, and the platforms that will be targeted.
