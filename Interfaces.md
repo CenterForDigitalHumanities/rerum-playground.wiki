@@ -9,6 +9,7 @@
 * lite viewer for Collections, Manifests, transcriptions
 * render list of items
 * show query results
+* [Web Maps](google.com?q=webpamss?")
 
 ### Workflow
 * Import an item
